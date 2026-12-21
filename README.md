@@ -1,1 +1,1 @@
-Click this link to live website: https://kassem404.github.io/HouseFood/
+Click here to open the live website: https://kassem404.github.io/HouseFood/
