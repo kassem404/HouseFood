@@ -1,159 +1,237 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HouseFood</title>
+    <meta name="description" content="HouseFood — Where Every Meal Feels Like Home. Order from top-rated local kitchens.">
+    <title>HouseFood — Where Every Meal Feels Like Home</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="small_icon.ico" type="image/x-icon">
 </head>
 <body>
-    <div class="top-right-buttons">
-        <div class="button-container">
-            <a href="#" class="signup-button">Sign Up</a>
-            <a href="#" class="login-button">Login</a>
-        </div>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="container">
-        <div class="centered">
-            <img src="large_icon.png" alt="HouseFood Logo" class="logo">
-            <p class="slogan">Where Every Meal Feels Like Home</p>
-        </div>
-        <br>
-        <p class="top-picks">Top Picks:</p>
-        <div class="food-images">
-            <div class="food-item">
-                <img src="doner.jpg" alt="Doner" class="food-image">
-                <p class="food-name">Doner</p>
-            </div>
-            <div class="food-item">
-                <img src="burger.jpg" alt="Burger" class="food-image">
-                <p class="food-name">Burger</p>
-            </div>
-            <div class="food-item">
-                <img src="pizza.jpg" alt="Pizza" class="food-image">
-                <p class="food-name">Pizza</p>
-            </div>
-            <div class="food-item">
-                <img src="rice.jpg" alt="Rice" class="food-image">
-                <p class="food-name">Rice</p>
-            </div>
-            <div class="food-item">
-                <img src="fries.jpg" alt="Fries" class="food-image">
-                <p class="food-name">Fries</p>
-            </div>
-            <div class="food-item">
-                <img src="salad.jpg" alt="Salad" class="food-image">
-                <p class="food-name">Salad</p>
-            </div>
-            <div class="food-item">
-                <img src="soup.jpg" alt="Soup" class="food-image">
-                <p class="food-name">Soup</p>
-            </div>
-            <div class="food-item">
-                <img src="drinks.jpg" alt="Drinks" class="food-image">
-                <p class="food-name">Drinks</p>
-            </div>
-        </div>
+    <header class="site-header">
+        <a href="#" class="brand" aria-label="HouseFood home">
+            <img src="small_icon.ico" alt="" class="brand-icon">
+            <span>HouseFood</span>
+        </a>
+        <nav class="site-nav" aria-label="Account">
+            <a href="#" class="btn btn-secondary">Sign Up</a>
+            <a href="#" class="btn btn-primary">Login</a>
+        </nav>
+    </header>
 
-        <p class="all-kitchens">All Kitchens:</p>
-        <div class="food-images">
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 1" class="kitchen-image">
-                <span class="rating">⭐4.9</span>
-            </div>
+    <main id="main" class="container">
 
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 2" class="kitchen-image">
-                <span class="rating">⭐4.7</span>
-            </div>
+        <!-- Hero -->
+        <section class="hero">
+            <img src="large_icon.png" alt="HouseFood logo" class="logo">
+            <h1 class="slogan">Where Every Meal Feels Like Home</h1>
+            <p class="hero-sub">Fresh, homemade dishes delivered from kitchens you can trust.</p>
+            <a href="#top-picks" class="btn btn-primary btn-large">Browse the menu</a>
+        </section>
 
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 3" class="kitchen-image">
-                <span class="rating">⭐4.4</span>
+        <!-- Top Picks -->
+        <section id="top-picks" class="section" aria-labelledby="top-picks-title">
+            <h2 id="top-picks-title" class="section-title">Top Picks</h2>
+            <div class="grid grid-food">
+                <a href="#" class="card food-card">
+                    <img src="doner.jpg" alt="Doner kebab" class="food-image">
+                    <p class="food-name">Doner</p>
+                </a>
+                <a href="#" class="card food-card">
+                    <img src="burger.jpg" alt="Burger" class="food-image">
+                    <p class="food-name">Burger</p>
+                </a>
+                <a href="#" class="card food-card">
+                    <img src="pizza.jpg" alt="Pizza" class="food-image">
+                    <p class="food-name">Pizza</p>
+                </a>
+                <a href="#" class="card food-card">
+                    <img src="rice.jpg" alt="Rice dish" class="food-image">
+                    <p class="food-name">Rice</p>
+                </a>
+                <a href="#" class="card food-card">
+                    <img src="fries.jpg" alt="Fries" class="food-image">
+                    <p class="food-name">Fries</p>
+                </a>
+                <a href="#" class="card food-card">
+                    <img src="salad.jpg" alt="Salad" class="food-image">
+                    <p class="food-name">Salad</p>
+                </a>
+                <a href="#" class="card food-card">
+                    <img src="soup.jpg" alt="Soup" class="food-image">
+                    <p class="food-name">Soup</p>
+                </a>
+                <a href="#" class="card food-card">
+                    <img src="drinks.jpg" alt="Drinks" class="food-image">
+                    <p class="food-name">Drinks</p>
+                </a>
             </div>
+        </section>
 
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 4" class="kitchen-image">
-                <span class="rating">⭐4.2</span>
-            </div>
-        </div>
-        <div class="food-images">
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 5" class="kitchen-image">
-                <span class="rating">⭐4.1</span>
-            </div>
+		<!-- All Kitchens -->
+	<section class="section" aria-labelledby="kitchens-title">
+	    <h2 id="kitchens-title" class="section-title">All Kitchens</h2>
+	    <div class="grid grid-kitchens">
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Anatolian Doner House" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Anatolian Doner House</span>
+		        <span class="rating" aria-label="Rated 4.9 out of 5">
+		            <span aria-hidden="true">⭐</span> 4.9
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Burger Junction" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Burger Junction</span>
+		        <span class="rating" aria-label="Rated 4.7 out of 5">
+		            <span aria-hidden="true">⭐</span> 4.7
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Napoli Pizza Corner" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Napoli Pizza Corner</span>
+		        <span class="rating" aria-label="Rated 4.4 out of 5">
+		            <span aria-hidden="true">⭐</span> 4.4
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Golden Grain Rice Bowl" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Golden Grain Rice Bowl</span>
+		        <span class="rating" aria-label="Rated 4.2 out of 5">
+		            <span aria-hidden="true">⭐</span> 4.2
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Crispy Fry Co." class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Crispy Fry Co.</span>
+		        <span class="rating" aria-label="Rated 4.1 out of 5">
+		            <span aria-hidden="true">⭐</span> 4.1
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Garden Fresh Salads" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Garden Fresh Salads</span>
+		        <span class="rating" aria-label="Rated 4.1 out of 5">
+		            <span aria-hidden="true">⭐</span> 4.1
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="The Daily Ladle" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">The Daily Ladle</span>
+		        <span class="rating" aria-label="Rated 3.9 out of 5">
+		            <span aria-hidden="true">⭐</span> 3.9
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Fizz & Sip Drinks Bar" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Fizz & Sip Drinks Bar</span>
+		        <span class="rating" aria-label="Rated 3.8 out of 5">
+		            <span aria-hidden="true">⭐</span> 3.8
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Berlin Doner Kebap" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Berlin Doner Kebap</span>
+		        <span class="rating" aria-label="Rated 3.6 out of 5">
+		            <span aria-hidden="true">⭐</span> 3.6
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Smash & Stack Burgers" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Smash & Stack Burgers</span>
+		        <span class="rating" aria-label="Rated 3.4 out of 5">
+		            <span aria-hidden="true">⭐</span> 3.4
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Woodfire Pizza Bros" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Woodfire Pizza Bros</span>
+		        <span class="rating" aria-label="Rated 3.2 out of 5">
+		            <span aria-hidden="true">⭐</span> 3.2
+		        </span>
+		    </div>
+		</a>
+		<a href="#" class="card kitchen-card">
+		    <img src="kitchen.png" alt="Rice & Spice Kitchen" class="kitchen-image">
+		    <div class="kitchen-meta">
+		        <span class="kitchen-name">Rice & Spice Kitchen</span>
+		        <span class="rating" aria-label="Rated 3.0 out of 5">
+		            <span aria-hidden="true">⭐</span> 3.0
+		        </span>
+		    </div>
+		</a>
+	    </div>
+	</section>
 
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 6" class="kitchen-image">
-                <span class="rating">⭐4.1</span>
-            </div>
-
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 7" class="kitchen-image">
-                <span class="rating">⭐3.9</span>
-            </div>
-
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 8" class="kitchen-image">
-                <span class="rating">⭐3.8</span>
-            </div>
-        </div>
-        <div class="food-images">
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 9" class="kitchen-image">
-                <span class="rating">⭐3.6</span>
-            </div>
-
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 10" class="kitchen-image">
-                <span class="rating">⭐3.4</span>
-            </div>
-
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 11" class="kitchen-image">
-                <span class="rating">⭐3.2</span>
-            </div>
-
-            <div class="kitchen-container">
-                <img src="kitchen.png" alt="Kitchen 12" class="kitchen-image">
-                <span class="rating">⭐3.0</span>
-            </div>
-        </div>
-
-        <br>
-        <div class="contact-info">
-            <p class="contact-us">Contact Us:</p>
-            <form id="contact-form" onsubmit="return validateForm()">
-                <div class="input-container">
-                    <select id="feedback-type" class="feedback-select">
+        <!-- Contact -->
+        <section class="section contact-section" aria-labelledby="contact-title">
+            <h2 id="contact-title" class="section-title">Contact Us</h2>
+            <form id="contact-form" class="contact-form" novalidate>
+                <div class="field">
+                    <label for="feedback-type">Feedback type <span aria-hidden="true">*</span></label>
+                    <select id="feedback-type" name="feedback-type" required>
                         <option value="" disabled selected>-- Feedback Type --</option>
                         <option value="List my Restaurant">List my Restaurant</option>
                         <option value="Order Issue">Order Issue</option>
                         <option value="Other">Other</option>
                     </select>
+                    <p class="error-message" id="feedback-type-error" role="alert"></p>
                 </div>
-                <div class="input-container">
-                    <input type="text" id="name" placeholder="Name">
+                <div class="field">
+                    <label for="name">Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <p class="error-message" id="name-error" role="alert"></p>
                 </div>
-                <div class="input-container">
-                    <input type="email" id="email" placeholder="Email">
+                <div class="field">
+                    <label for="email">Email <span aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <p class="error-message" id="email-error" role="alert"></p>
                 </div>
-                <div class="input-container">
-                    <input type="text" id="phone" placeholder="Phone">
+                <div class="field">
+                    <label for="phone">Phone <span aria-hidden="true">*</span></label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+                    <p class="error-message" id="phone-error" role="alert"></p>
                 </div>
-                <div class="input-container">
-                    <textarea id="message" rows="4" placeholder="Message"></textarea>
+                <div class="field">
+                    <label for="message">Message <span aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <p class="error-message" id="message-error" role="alert"></p>
                 </div>
-                <button type="button" class="submit-button" onclick="validateForm()">Submit</button>
+                <button type="submit" class="btn btn-primary btn-large">Submit</button>
+                <p class="success-message" id="form-success" role="status" hidden>
+                    ✅ Thanks! Your message has been received — we'll get back to you soon.
+                </p>
             </form>
-        </div>
-    </div>
-    <div class="copyright">
-        <hr class="grey-line">
+        </section>
+    </main>
+
+    <footer class="site-footer">
         <p>Copyright &copy; 2024 HouseFood Inc. All rights reserved.</p>
-    </div>
-    <script src="function.js"></script> <!-- Place the script tag here -->
+    </footer>
+
+    <script src="function.js"></script>
 </body>
 </html>
